@@ -1,0 +1,61 @@
+.overlay{
+    position:fixed;
+    top:10px;
+   
+    left:auto;
+    border:2px solid rgb(170, 140, 134) ;
+    border-radius: 30px;
+    background-color:white;
+}
+.signup{
+    height:500px;
+    width:600px;
+    margin:20px auto 0 auto;
+  
+    color:black;
+    display:flex;
+    flex-direction:column;
+}
+.input{
+    width:80%;
+    height:40px;
+    margin:10px auto 10px auto;
+}
+.error{
+    color:red;
+    font-size:smaller;
+    height:20px;
+    width:auto;
+    margin:10px auto 10px auto;
+
+
+}
+.success{
+   color:green;
+    font-size:smaller;
+    height:20px;
+    width:auto; 
+    margin:10px auto 10px auto;
+
+}
+.buttoncontainer{
+    display:flex;
+    flex-direction:row;
+    justify-content:end;
+    gap:10px;
+    font-size:1.5em;
+}
+.button{
+    margin-right:10px;
+}
+.cross{
+       
+       position: absolute;
+       top:-5px;
+       right: -5px;
+       background-color:white;
+    
+}
+.title{
+    margin-left:50px 
+}

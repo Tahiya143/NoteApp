@@ -1,0 +1,9 @@
+.AccountActivated {
+       display:flex;
+       flex-direction:column;
+       align-items:center;
+}
+.AccountActivated h1{
+    color:indianred;
+    font-size:2rem;
+}
